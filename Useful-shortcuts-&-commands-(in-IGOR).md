@@ -13,7 +13,9 @@ Autoscale graphe: Ctrl+A
 
 
 1D waves: display wavename
+
 2D waves: display; appendimage wavename
+
 Appending data to graph: Activate graph of interest, use commend append (or "AppendToGraph) wavename
      * depending on what you are appending, you might have to use different flags, such as /vert (goes after append)
 
