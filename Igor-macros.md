@@ -69,7 +69,7 @@ EDC and XPS Core levels.
    * Make k parallel plot
      * k increments: 2000 (always)
 
-* Convert to BE
+* Convert to BE - leave this for last!
   * Convert kinetic to binding energy
   * Enter the value of the Fermi level kinetic energy (eV)
   * If you are not provided with the value, you can determine it by doing a Fermi level fit on a clean metal data (you can bin it over a certain angel/k window)
