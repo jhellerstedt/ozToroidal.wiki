@@ -19,12 +19,12 @@ Autoscale graphe: Ctrl+A
 Appending data to graph:
 
 Activate graph of interest, use commend append (or "AppendToGraph) wavename
-     * depending on what you are appending, you might have to use different flags, such as /vert (goes after append)
+     1. depending on what you are appending, you might have to use different flags, such as /vert (goes after append)
 
 
 Summing 2 waves: 
-     1. duplicate a wave: duplicate wavename1 sumTest
-     2. sumTest += wavename2
+     1.  duplicate a wave: duplicate wavename1 sumTest
+     2.  sumTest += wavename2
 
 Subtracting 2 waves (gives you a "difference" wave):
 - waves should be taken in identical situation (phi, theta, Ekin etc)
