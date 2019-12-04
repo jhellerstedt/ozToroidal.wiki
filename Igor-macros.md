@@ -47,6 +47,22 @@ display single cut, select bad index with cursor, click "Fix Single Step in DB"
 ![Igor EDC panel screenshot](https://github.com/jhellerstedt/ozToroidal/blob/master/Igor_screenshots/EDC%20panel.png)
 
 EDC and XPS Core levels.
+** Energy Window Summation
+*** Sum Mode
+**** Window % (better)
+**** Channels (more difficult)
+
+** Energy Window Calibration
+*** E win Calibration:
+*** Internal (leave it here)
+
+** EDC Processing
+*** Make k parallel plot
+**** k increments: 2000 (always)
+
+** Convert to BE
+Convert kinetic to binding energy
+Enter the value of the Fermi level kinetic energy (eV)
 
 * AzScan Panel
 ![Igor Az scan panel screenshot](https://github.com/jhellerstedt/ozToroidal/blob/master/Igor_screenshots/Az%20Scan%20panel.png)
