@@ -43,10 +43,10 @@ The main panel.
    * Offset Graph Polar Angle: global theta offset for the whole wave
 
 
-    * Fix Single Step in DB
-      * display single cut, select bad index with cursor, click "Fix Single Step in DB"
+   * Fix Single Step in DB
+     * display single cut, select bad index with cursor, click "Fix Single Step in DB"
 
-    * General Procedures
+   * General Procedures
 
 # EDC Panel
 ![Igor EDC panel screenshot](https://github.com/jhellerstedt/ozToroidal/blob/master/Igor_screenshots/EDC%20panel.png)
