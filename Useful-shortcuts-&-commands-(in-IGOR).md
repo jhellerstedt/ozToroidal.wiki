@@ -32,8 +32,8 @@ Summing 2 waves:
 
 Subtracting 2 waves (gives you a "difference" wave):
 
-1.      1. duplicate a wave: duplicate wavename1 DiffTest
-1.      2. DiffTest -= wavename2
-1.      3. Difference data usually looks good in red-white-blue ("French flag") colourscale
+      1. duplicate a wave: duplicate wavename1 DiffTest
+      2. DiffTest -= wavename2
+      3. Difference data usually looks good in red-white-blue ("French flag") colourscale
     
 - waves should be taken in identical situation (phi, theta, Ekin etc)
