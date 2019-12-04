@@ -1,12 +1,16 @@
 Duplicate graphs: Ctrl + D
 Duplicate wave (+rename): duplicate wavename waveNew
 
+
 Display/activate Igor "terminal": Ctrl+J
-Display/hide graphe cursors: Ctrl+I
+Display/hide graph cursors: Ctrl+I
+
 
 Autoscale graphe: Ctrl+A
 
+
 **Displaying data**
+
 
 1D waves: display wavename
 2D waves: display; appendimage wavename
