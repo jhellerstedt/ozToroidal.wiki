@@ -20,7 +20,7 @@ Appending data to graph:
 
 Activate graph of interest, use commend append (or "AppendToGraph) wavename
 
-     1. depending on what you are appending, you might have to use different flags, such as /vert (goes after append)
+- depending on what you are appending, you might have to use different flags, such as /vert (goes after append)
 
 
 Summing 2 waves: 
